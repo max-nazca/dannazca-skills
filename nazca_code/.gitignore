@@ -1,0 +1,7 @@
+data/source/
+data/output/
+data/scratch/
+data/tidy/
+__pycache__/
+*.pyc
+.env
